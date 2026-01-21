@@ -101,6 +101,12 @@ export default function Home() {
           </div>
           <nav className="flex items-center gap-4">
             <a
+              href="/analytics"
+              className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium"
+            >
+              Analytics
+            </a>
+            <a
               href="https://github.com/AbdulElahOthmanGwaith"
               target="_blank"
               rel="noopener noreferrer"
@@ -137,14 +143,14 @@ export default function Home() {
           </p>
           <div className="flex gap-3">
             <Button asChild size="lg">
-              <a href="https://github.com/AbdulElahOthmanGwaith" target="_blank" rel="noopener noreferrer">
-                <Github className="mr-2 h-5 w-5" />
-                View on GitHub
+              <a href="/analytics">
+                📊 View Analytics
               </a>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <a href="https://huggingface.co/AbdulElahGwaith" target="_blank" rel="noopener noreferrer">
-                🤗 Hugging Face
+              <a href="https://github.com/AbdulElahOthmanGwaith" target="_blank" rel="noopener noreferrer">
+                <Github className="mr-2 h-5 w-5" />
+                GitHub
               </a>
             </Button>
           </div>
